@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calibr — Contact &amp; Support</title>
+  <meta name="description" content="Get in touch with the person behind Calibr." />
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --fg: #f5f1ea;
+      --muted: #8a8680;
+      --accent: #b066ff;
+      --rule: #1f1f1f;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
+    body {
+      font-family: "Charter", "Iowan Old Style", "Georgia", "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 28px 96px;
+    }
+    .topbar {
+      margin-bottom: 56px;
+      font-family: -apple-system, "Inter", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+    }
+    .topbar a.home {
+      color: var(--fg);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      font-size: 40px;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      margin: 0 0 32px;
+      font-weight: 500;
+    }
+    .email-block {
+      font-size: 24px;
+      margin: 32px 0;
+    }
+    .email-block a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1px;
+    }
+    .email-block a:hover { color: var(--accent); }
+    p { margin: 0 0 16px; }
+    .meta {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .divider {
+      margin: 48px 0;
+      color: var(--muted);
+      text-align: center;
+      letter-spacing: 0.3em;
+    }
+    .footer-nav {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+      font-family: -apple-system, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .footer-nav a { color: var(--muted); text-decoration: none; }
+    .footer-nav a:hover { color: var(--fg); }
+    a.email-link { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="home" href="/">← Calibr</a>
+    </div>
+
+    <h1>Contact Calibr</h1>
+
+    <p>For any question, feedback, or support request:</p>
+
+    <p class="email-block">
+      <a href="mailto:hello@usecalibr.app">hello@usecalibr.app</a>
+    </p>
+
+    <p>For privacy-specific requests, use subject line <strong>"Privacy"</strong>.<br/>
+    For Terms-related questions, use subject line <strong>"Legal"</strong>.</p>
+
+    <p>We respond within 48 hours on business days.</p>
+
+    <div class="divider">—</div>
+
+    <p>Calibr is built by Oscar Berger, a fellow traveler who got tired of guessing his vibration.</p>
+
+    <div class="meta">
+      44 Avenue des Gobelins, 75013 Paris, France<br/>
+      SIRET 890 044 811 00036
+    </div>
+
+    <nav class="footer-nav">
+      <a href="/">Home</a>
+      <a href="/tos">Terms</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/legal">Legal</a>
+      <a href="/support">Support</a>
+    </nav>
+  </div>
+</body>
+</html>
